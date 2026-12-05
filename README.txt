@@ -36,4 +36,4 @@ Notas de la version 1.02:
 - "Simplifique" (con ayuda de mi hermano lol) entre varias comillas (muchas) las funciones, deberian de funcionar igual
 - Todas las funciones mantienen su nombre para que sea mas facil encontrarlas en los includes
 
-Notas: la versiones van de el nombre del archivo - nombre del archivo.1 - nombre del archivo.2
+Notas: la versiones van de el nombre del archivo - nombre del archivo.1 - nombre del archivo.2 - nombre del archivo.3
